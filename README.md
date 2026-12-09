@@ -156,7 +156,7 @@ Key highlights:
 ## 📁 Project Structure
 
 ```
-E-library/
+AI-library/
 ├── Api_Gateway/                # Spring Cloud Gateway — routing, JWT filter, Redis cache
 │   └── src/main/java/...
 ├── Authentication/             # Auth service — login, signup, OAuth2, JWT, password reset
@@ -229,8 +229,8 @@ E-library/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Praveenvkadam/E-library.git
-   cd E-library
+   git clone https://github.com/vaishnavi-ECE-sahyadri/Ai_library
+   cd AI-library
    ```
 
 2. **Start infrastructure services**
