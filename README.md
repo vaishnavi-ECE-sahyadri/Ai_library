@@ -30,7 +30,7 @@
 
 ## 🎯 Overview
 
-E-Library is a full-stack digital library platform that enables users to discover, read, and manage digital books through a scalable microservices architecture. The platform combines **Spring Boot** backend services with a **Next.js** frontend and an **AI-powered** analysis engine to deliver intelligent book summaries, text-to-speech, and content analysis.
+AI-Library is a full-stack digital library platform that enables users to discover, read, and manage digital books through a scalable microservices architecture. The platform combines **Spring Boot** backend services with a **Next.js** frontend and an **AI-powered** analysis engine to deliver intelligent book summaries, text-to-speech, and content analysis.
 
 Key highlights:
 - **8 independently deployable microservices** communicating via Kafka and REST
