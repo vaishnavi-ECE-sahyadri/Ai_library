@@ -1,5 +1,5 @@
 <p align="center">
-  <h1 align="center">📚 E-Library</h1>
+  <h1 align="center">📚 AI-Library</h1>
   <p align="center">
     A cloud-native digital library platform built with microservices architecture, featuring AI-powered book analysis, Razorpay subscription payments, and a modern Next.js frontend.
   </p>
@@ -476,4 +476,4 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 ---
 
 **Last Updated**: March 2026  
-**Repository**: [Praveenvkadam/E-library](https://github.com/Praveenvkadam/E-library)
+**Repository**: [VaishnaviKadam/AI-library]([https://github.com/vaishnavi-ECE-sahyadri/Ai_library])
